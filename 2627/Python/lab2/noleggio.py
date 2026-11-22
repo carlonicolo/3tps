@@ -46,6 +46,8 @@ for indice, lst in enumerate(lista_auto):
 scelta_auto = int(input("Segli il numero corrispondente alla marca dell'auto che preferisci: "))
 if lista_auto[scelta_auto] == "BMW":
     print(f'Hai scelto la BMW')
+
 # TODO
 # inserire le scelte
-elif 
+elif lista_auto[scelta_auto] == "Mercedes":
+    print(f'Hai scelto la Mercedes') 

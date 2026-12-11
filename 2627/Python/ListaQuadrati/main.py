@@ -7,9 +7,9 @@
 # di 10 e 100
 
 lst = [10,100,10000,5]
-print(type(lst))
+#print(type(lst))
 
-print(len(lst))
+#print(len(lst))
 loopNumber = len(lst) - 1
 
 lstRisultato = []
@@ -32,3 +32,17 @@ while(contatore < loopNumber):
     contatore = contatore + 1
 
 print(lstRisultato)
+
+
+print(lst[1])
+print(lst[2])
+
+for x in range(len(lstRisultato)):
+    print(f"I valori che sono la radice dei successivi sono {lst[lstRisultato[x]]}")
+
+x = 0    
+while (x < len(lstRisultato)):
+    #print(lstRisultato[x])
+    print(lst[lstRisultato[x]])
+    x = x + 1
+    

@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ordinamentoLista"/>
+        <attribute name="authors" value="carlo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-10 09:51:12 "/>
+        <attribute name="created" value="Y2FybG87SlVaQTsyMDI2LTEyLTA0OyIwOTozODo1MSAiOzIwNDE="/>
+        <attribute name="edited" value="Y2FybG87SlVaQTsyMDI2LTEyLTEwOyIwOTo1MToxMiAiOzEyOzIxODg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="primoValore" type="Integer" array="False" size=""/>
+            <declare name="secondoValore" type="Integer" array="False" size=""/>
+            <declare name="lst" type="Integer" array="True" size="5"/>
+            <assign variable="lst[0]" expression="2"/>
+            <assign variable="lst[1]" expression="10"/>
+            <assign variable="lst[2]" expression="100"/>
+            <assign variable="lst[3]" expression="10000"/>
+            <assign variable="lst[4]" expression="5"/>
+            <declare name="loopNumber" type="Integer" array="False" size=""/>
+            <assign variable="loopNumber" expression="Size(lst) - 1"/>
+            <declare name="lstRisultato" type="Integer" array="True" size="Size(lst)-1"/>
+            <output expression="&quot;La lunghezza dell'array lst &#232;: &quot; &amp;loopNumber" newline="True"/>
+            <declare name="contatore" type="Integer" array="False" size=""/>
+            <assign variable="contatore" expression="0"/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <assign variable="i" expression="0"/>
+            <while expression="contatore &lt; loopNumber">
+                <assign variable="primoValore" expression="lst[contatore]"/>
+                <assign variable="secondoValore" expression="lst[contatore+1]"/>
+                <if expression="secondoValore == primoValore*primoValore">
+                    <then>
+                        <output expression="&quot;Il valore: &quot; &amp;primoValore&amp; &quot; &#232; la radice quadrata di: &quot; &amp;secondoValore" newline="True"/>
+                        <assign variable="lstRisultato[i]" expression="contatore+1"/>
+                        <assign variable="i" expression="i + 1"/>
+                    </then>
+                    <else/>
+                </if>
+                <assign variable="contatore" expression="contatore + 1"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

@@ -22,3 +22,18 @@ Note importanti:
 - il programma deve gestire i casi imprevisti di tre termini, es: “5 5 7” o “5 5 +” stampando un messaggio di errore.
 
 '''
+
+num1 = int(input("Inserisci il primo numero: "))
+num2 = int(input("Inserisci il secondo numero: "))
+
+operazione = ["+","-","*","/"]
+print("Scegli il tipo di operazione che vuoi utilizzare: ")
+for i in range(len(operazione)):
+    print(f"[{i}] per {operazione[i]}")
+op_scelta = int(input())
+print(operazione[op_scelta])
+
+if(operazione[op_scelta] == "*"):
+    res = num1 * num2
+
+print(f"Il risultato dell'operazione di {num1} {operazione[op_scelta]} {num2} è: {res}")
